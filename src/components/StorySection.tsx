@@ -1,7 +1,7 @@
 "use client";
 
 
-import { motion, useTransform, useScroll, MotionValue } from "framer-motion";
+import { motion, useTransform, MotionValue } from "framer-motion";
 
 interface StorySectionProps {
     headline: string;
